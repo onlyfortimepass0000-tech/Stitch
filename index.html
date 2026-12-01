@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1E2230">
+  <title>Stitch by Pooja — Studio Ledger</title>
+  <meta name="description" content="The digital ledger for Stitch by Pooja: every order, every garment, every stage — visible from anywhere.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-mode="staff">
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#/" aria-label="Stitch by Pooja — studio overview">
+      <img src="assets/logo.png" alt="" width="40" height="40">
+      <span class="brand-text"><b>Studio Ledger</b><small>Stitch by Pooja</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5V20h-5v-5H9v5H4z"/></svg><span>Overview</span></a>
+      <a href="#/orders" data-nav="orders"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg><span>Orders</span></a>
+      <a href="#/new" data-nav="new"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>New order</span></a>
+      <a href="#/track" data-nav="track"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><span>Customer view</span></a>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="foot" id="foot">
+    <span>Shop No. 1, Raj Residency, Near Brahmand Society, off GB Road, Thane (W) 400607</span>
+    <button type="button" class="linkish" id="reset-demo">Reset demo data</button>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:24px">Studio Ledger needs JavaScript to run.</p></noscript>
+  <script src="app.js"></script>
+</body>
+</html>
